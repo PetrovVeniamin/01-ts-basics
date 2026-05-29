@@ -9,7 +9,7 @@ interface Product {
 
 
 
-const products = [
+const products: Product[] = [
   { id: 1, title: "Phone" },
   { id: 2, title: "Laptop" },
 ];
